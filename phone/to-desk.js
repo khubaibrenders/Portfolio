@@ -1,0 +1,2 @@
+/* This page is for phones. Somebody who opens its address on a computer without a touch screen, from a link shared by phone for example, gets the 3D desk. The other way round is decided at the top of ../index.html with the same signs of touch, so the two can't send anyone back and forth. */
+(function () { var touch = navigator.maxTouchPoints > 0 || "ontouchstart" in window || matchMedia("(any-pointer:coarse)").matches || /iPhone|iPod/.test(navigator.userAgent); if (!touch && !/[?&]phone\b/.test(location.search)) location.replace("../" + location.hash); })();
