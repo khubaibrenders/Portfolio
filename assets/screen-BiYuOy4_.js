@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./walk-Dl3X96ua.js","./rolldown-runtime-3_BB9ymo.js","./body-BRTspMqh.js","./body-C1KgcyNm.css","./feed-DAMjeUEo.js","./preload-helper-Tajvzt7p.js","./walk-Dp3lyI_T.css"])))=>i.map(i=>d[i]);
+import"./modulepreload-polyfill-BnyTyFZV.js";import{t}from"./preload-helper-Tajvzt7p.js";var e=new URLSearchParams(location.search).get(`type`);e&&document.body.classList.add(`type-`+e),await t(()=>import(`./walk-Dl3X96ua.js`),__vite__mapDeps([0,1,2,3,4,5,6]),import.meta.url);
